@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"m":"com.masrofy","l":"com.masrofy"},{"m":"com.masrofy","l":"com.masrofy.model"},{"m":"com.masrofy","l":"com.masrofy.repository"},{"m":"com.masrofy","l":"com.masrofy.service"},{"m":"com.masrofy","l":"com.masrofy.ui"}];updateSearchResults();
